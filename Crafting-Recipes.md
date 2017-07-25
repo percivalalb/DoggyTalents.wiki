@@ -9,7 +9,7 @@
 ### Dog Bed
 ![](http://i.imgur.com/p2akGMG.png)
 
-### Training Treat (Shapeless)
+### Training Treat
 ![](http://i.imgur.com/fbvP0AH.png)
 
 ### Super Treat (Shapeless)
@@ -44,3 +44,6 @@
 
 ### Throw Bone
 ![](http://i.imgur.com/Km6mh1o.png)
+
+### Treat Bag
+<img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/2017-07-25_10.34.45.png" width=245>
