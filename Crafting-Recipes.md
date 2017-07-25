@@ -1,46 +1,46 @@
 # All of the recipes currently in Doggy Talents
 
-### Food Bowl
+### [[Food Bowl]]
 ![](http://i.imgur.com/hnZOYBd.png)
 
-### Dog Bath
+### [[Dog Bath]]
 <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/2017-07-24_20.15.19.png" width=245>
 
-### Dog Bed
+### [[Dog Bed]]
 ![](http://i.imgur.com/p2akGMG.png)
 
-### Training Treat
+### [[Training Treat]] (Shapeless)
 ![](http://i.imgur.com/fbvP0AH.png)
 
-### Super Treat
+### [[Super Treat]] (Shapeless)
 ![](http://i.imgur.com/OYs4VPt.png)
 
-### Master Treat
+### [[Master Treat]] (Shapeless)
 ![](http://i.imgur.com/T4GqLoz.png)
 
-### Dire Treat
+### [[Dire Treat]] (Shapeless)
 <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/2017-07-24_20.14.23.png" width=245>
 
-### Breeding Bone
+### [[Breeding Bone]] (Shapeless)
 ![](http://i.imgur.com/sSqiBNW.png)
 
-### Collar Sheers
+### [[Collar Sheers]]
 ![](http://i.imgur.com/0d8RUUC.png)
 
-### Chew Stick
+### [[Chew Stick]]
 <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/2017-07-24_20.15.14.png" width=245>
 
-### Radar
+### [[Radar]]
 <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/2017-07-24_20.15.10.png" width=245>
 
-### Radio Collar
+### [[Radio Collar]]
 <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/2017-07-24_20.43.23.png" width=245>
 
-### Wool Collar
+### [[Wool Collar]]
 <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/2017-07-24_20.15.03.png" width=245>
 
-### Command Emblem
+### [[Command Emblem]]
 ![](http://i.imgur.com/XjTBSIe.png)
 
-### Throw Bone
+### [[Throw Bone]]
 ![](http://i.imgur.com/Km6mh1o.png)
