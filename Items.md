@@ -29,7 +29,7 @@ This item is like a map, but for locating your dog when it has the Radio Collar 
 This item allows your dog to be located with the help of the Radar item. To equip it on your dog, right click your dog with the item in your main hand.
 
 ### Wool Collar <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/wool_collar.png" width=32>
-This gives your dog a collar! To equip the collar, right click on your dog with the collar in your main hand. You can customize the color of the collars! To do so, just add it and dyes in a crafting table or applying it directly to your dog. You can take them off by using the Collar Sheers
+This gives your dog a collar! To equip the collar, right click on your dog with the collar in your main hand. You can customize the color of the collars in a similar fashion as in the Wearable Backpacks mod! To do so, just add it and dyes in a crafting table or applying it directly to your dog. You can take them off by using the Collar Sheers
 
 ### Command Emblem <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/command_emblem.png" width=32>
 This item allows you give orders to your dog through keybinds (The direction arrow keys by default). The up arrow makes your dog stand up, the down arrow makes it sit down, the left arrow makes the dog stop what it's doing, and the right arrow makes the dog come to you. These commands only activate if you have the item in your hands.
