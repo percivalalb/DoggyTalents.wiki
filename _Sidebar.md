@@ -1,9 +1,5 @@
-### [[Home]]
+# [[Home]]
 
-***
 
-### Getting Started
-
-***
-
-[[Crafting Recipes]]
+## Getting Started
+### [[Crafting Recipes]]
