@@ -1,8 +1,9 @@
 **[[Home]]**
 
 **[[Getting Started]]**
-+ [[Crafting Recipes]]  
++ [[Crafting Recipes]]
++ [[Items]]  
 ![](https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/wool_collar.png) Wool Collar
-+ [[Items]]
+![](https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/command_emblem.png) Command Emblem
 + [[Blocks]]
 + [[Talents]]
