@@ -1,4 +1,4 @@
-# All of items currently in Doggy Talents.
+All of items currently in Doggy Talents.
 For crafting recipes, visit the [[Crafting Recipes]] Page
 
 ### Training Treat <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/training_treat.PNG" width=32>
