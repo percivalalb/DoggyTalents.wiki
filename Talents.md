@@ -1,4 +1,4 @@
-# All of the talents currently present in Doggy Talents
+All of the talents currently present in Doggy Talents
 
 - **Black Pelt**: Improves critical hit rate, which increases damage by 50%.
 - **Guard Dog**: Increases the chance that your dog will completely block a physical attack.
