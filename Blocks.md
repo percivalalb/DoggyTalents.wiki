@@ -1,4 +1,4 @@
-# All blocks currently in Doggy Talents
+All blocks currently in Doggy Talents
 
 ### Food Bowl <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/foodBowl.png" width=32>
 This block allows you to store food for your dog. The dog can directly go and eat the food inside the bowl. You can also store items from the Treat Bag into the bowl by right clicking on the bowl with the bag.
