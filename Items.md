@@ -35,7 +35,10 @@ This gives your dog a collar! To equip the collar, right click on your dog with 
 This item allows you give orders to your dog through keybinds (The direction arrow keys by default). The up arrow makes your dog stand up, the down arrow makes it sit down, the left arrow makes the dog stop what it's doing, and the right arrow makes the dog come to you. These commands only activate if you have the item in your hands. This item can be obtained with the Starting Items configuration set to true or if you [[craft|Crafting Recipes]] the item.
 
 ### Throw Bone <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/throw_bone.png" width=32> <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/throw_bone_wet.png" width=32>
-You can play with your dog with this item! First, set your dog into Docile mode, then right click to throw the bone. The dog to take off after the bone, grab it, and give it back to you as a Drool Throw Bone. To throw the bone again, you must clean the bone off first by right clicking it or adding it to a crafting table in order to get a Throw Bone. 
+You can play with your dog with this item! First, set your dog into [docile mode](https://github.com/ProPercivalalb/DoggyTalents/wiki/Behavior), then right click to throw the bone. The dog to take off after the bone, grab it, and give it back to you as a Drool Throw Bone(the last image next to the heading). To throw the bone again, you must clean the bone off first by right clicking it or adding it to a crafting table in order to get a Throw Bone. 
+
+### Throw Stick <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/throw_stick.png" width=32> <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/throw_stick_wet.png" width=32>
+This functions the same way as the Throw Bone.
 
 ### Doggy Charm <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/doggy_charm.png" width=32>
 This special item allows you to call up a already tamed and 'converted' (wolf  that has been domesticated into a dog using a Training Treat) dog. This item can only be obtained with the Starting Items configuration set to true.
