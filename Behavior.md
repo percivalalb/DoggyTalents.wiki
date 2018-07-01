@@ -76,5 +76,8 @@ This button toggles rather you can hit the dog or not. It is set to false by def
 ### Texture Index
 This selection changes the current texture of your dog. It cycles between 13 different textures (including the default vanilla one). There is an intentional bug where if you go pass the default 13 textures, it just displays a missing texture, however this near "infinite" texture selection allows for others to add custom textures to dogs via texturepacks/resourcepacks.
 
+The following image is all of the current textures a dog can have.
+<img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/2018-07-01_16.45.32.png" width=700>
+
 ### Obey Others
 This button toggles rather other players (whom do not own the dog) can interact with the dog. This is set to false by default. Once it is enabled, other players can interact and give orders to the dog.
