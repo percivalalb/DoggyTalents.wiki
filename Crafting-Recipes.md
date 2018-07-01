@@ -45,5 +45,8 @@
 ### Throw Bone
 ![](http://i.imgur.com/Km6mh1o.png)
 
+### Throw Stick
+<img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/2018-07-01_14.41.13.png" width=245>
+
 ### Treat Bag
 <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/2017-07-25_10.34.45.png" width=245>
