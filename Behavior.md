@@ -1,4 +1,5 @@
-All of dog behavioral modes and genders available in Doggy Talents.
+All of dog behaviors available in Doggy Talents.
+
 # Modes
 These control how the dog reacts to other entities and interacts with you
 The tips of each mode appear above the dog as in the following image
