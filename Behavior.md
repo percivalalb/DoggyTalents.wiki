@@ -21,7 +21,7 @@ In this mode, your dog will follow you and will attack any mob that draws near. 
 ### Tactical (T)
 In this mode, your dog will follow you but will not attack anything unless you use the command beam to attack the entity you right click on (with the item in hand). This mode will show up as the tip ,"(T)" just above the dog's name.
 
-### Incapacitated
+### Incapacitated (I)
 In this mode, your dog will be covered in blood and it will not attack nor will let you interact with it (expect to let you make it sit down). The dog will enter this mode only when its health is 1/2 of a heart (1 HP) and its health will not reach 0, preventing the dog from dying. The dog will eventually exit this mode once its health reaches above 1 HP, however it will not be at full health after exiting this mode. To force the dog to exit the mode at full heath, feed it a cake. This mode can be turned off in the configuration settings. This mode will show up as the tip ,"(I)" just above the dog's name.
 
 # Hunger
