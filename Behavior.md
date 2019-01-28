@@ -1,4 +1,4 @@
-All of dog behaviors available in Doggy Talents.
+All of the dog behaviours available in Doggy Talents.
 
 # Modes
 These control how the dog reacts to other entities and interacts with you
@@ -7,22 +7,22 @@ The tips of each mode appear above the dog as in the following image
 <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/2018-07-01_13.41.13.png" width=700>
 
 ### Docile (D)
-In this mode, your dog will follow you but not attack anything. They will also play fetch with you when you throw the Throw Bone or Throw Stick. This mode will show up as the tip ,"(D)" just above the dog's name.
+In this mode, your dog will follow you but not attack anything. They will also play fetch with you when you throw the Throw Bone or Throw Stick. This mode will show up as the tip,"(D)" just above the dog's name.
 
 ### Wandering (W)
-In this mode, your dog will stay near its bowl and wait for your next command. To set you dog's bowl, simply place one and bring your dog withing 1 block of it. This mode will show up as the tip ,"(W)" just above the dog's name.
+In this mode, your dog will stay near its bowl and wait for your next command. To set your dog's bowl, simply place one and bring your dog within 1 block of it. This mode will show up as the tip,"(W)" just above the dog's name.
 
 ### Aggressive (A)
-In this mode, your dog will follow you and attack anything that either attacks you or that you attack. This mode will show up as the tip ,"(W)" just above the dog's name.
+In this mode, your dog will follow you and attack anything that either attacks you or that you attack. This mode will show up as the tip,"(A)" just above the dog's name.
 
 ### Berserker (B)
-In this mode, your dog will follow you and will attack any mob that draws near. This mode will show up as the tip ,"(B)" just above the dog's name.
+In this mode, your dog will follow you and will attack any mob that draws near. This mode will show up as the tip,"(B)" just above the dog's name.
 
 ### Tactical (T)
-In this mode, your dog will follow you but will not attack anything unless you use the command beam to attack the entity you right click on (with the item in hand). This mode will show up as the tip ,"(T)" just above the dog's name.
+In this mode, your dog will follow you but will not attack anything unless you use the command beam to attack the entity you right click on (with the item in hand). This mode will show up as the tip,"(T)" just above the dog's name.
 
 ### Incapacitated (I)
-In this mode, your dog will be covered in blood and it will not attack nor will let you interact with it (expect to let you make it sit down). The dog will enter this mode only when its health is 1/2 of a heart (1 HP) and its health will not reach 0, preventing the dog from dying. The dog will eventually exit this mode once its health reaches above 1 HP, however it will not be at full health after exiting this mode. To force the dog to exit the mode at full heath, feed it a cake. This mode can be turned off in the configuration settings. This mode will show up as the tip ,"(I)" just above the dog's name.
+In this mode, your dog will be covered in blood and it will not attack nor will let you interact with it (except to let you make it sit down). The dog will enter this mode only when its health is 1/2 of a heart (1 HP) and its health will not reach 0, preventing the dog from dying. The dog will eventually exit this mode once its health reaches above 1 HP, however, it will not be at full health after exiting this mode. To force the dog to exit the mode at full health, feed it a cake. This mode can be turned off in the configuration settings. This mode will show up as the tip,"(I)" just above the dog's name.
 
 # Hunger
 The tip of the dog's hunger appear above the dog as in the following image
@@ -35,23 +35,23 @@ Genders affect how dogs breed. These are configurable. With genders enabled, dog
 <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/2018-07-01_13.41.13.png" width=700>
 
 # Level Systems
-Dogs level up when being given [treats](https://github.com/ProPercivalalb/DoggyTalents/wiki/Items). Each treat can level a dog up to a certain level until it reaches the maximum "normal" level of 60, then the maximum "dire" level of 30 (in total of 90).
+Dogs level up when being given [treats](https://github.com/ProPercivalalb/DoggyTalents/wiki/Items). Each treat can level a dog up to a certain level until it reaches the maximum "normal" level of 60, then the maximum "dire" level of 30 (in a total of 90).
 
-## Normal leveling
-The normal leveling system is the default leveling path, in which the dog just gains more points as well as an additional 1 HP with every other level. Once it reaches the maximum level for this path, it have a total health of 27 HP.
+## Normal levelling
+The normal levelling system is the default levelling path, in which the dog just gains more points as well as an additional 1 HP with every other level. Once it reaches the maximum level for this path, it has total health of 27 HP.
 
 * [Training treats](https://github.com/ProPercivalalb/DoggyTalents/wiki/Items#training-treat-) can level the dog up to level 20.
 * [Super treats](https://github.com/ProPercivalalb/DoggyTalents/wiki/Items#super-treat-) can level the dog up to level 40.
-* [Master treats](https://github.com/ProPercivalalb/DoggyTalents/wiki/Items#master-treat-) can level the dog up to level 60, which is the maximum level for the normal leveling system.
+* [Master treats](https://github.com/ProPercivalalb/DoggyTalents/wiki/Items#master-treat-) can level the dog up to level 60, which is the maximum level for the normal levelling system.
 
 ## Dire Leveling
-The dire leveling system goes beyond the normal leveling path, in which the dog just gains more points as well as additional health with each level. Once it reaches the maximum level for this path, it will not only have a total health of 30 HP, it will also be immortal and begin to spawn nether portal particles (this can be configured).
+The dire levelling system goes beyond the normal levelling path, in which the dog just gains more points as well as additional health with each level. Once it reaches the maximum level for this path, it will not only have total health of 30 HP, it will also be immortal and begin to spawn nether portal particles (this can be configured).
 
-* [Dire treats](https://github.com/ProPercivalalb/DoggyTalents/wiki/Items#dire-treat-) can level the dog up to level 30, which is the maximum level for the dire leveling system.
+* [Dire treats](https://github.com/ProPercivalalb/DoggyTalents/wiki/Items#dire-treat-) can level the dog up to level 30, which is the maximum level for the dire levelling system.
 
 ## Talent Leveling
-You can use the points that your dog gains from leveling up to get and upgrade their talents. Each talent have a maximum level of 5. As default, dogs start off with 15 points (which is enough to level 1 talent all the way to its maximum). As each talent levels up, it takes the amount of points as the next level in order to upgrade it, as the following goes:
-* It takes 1 point to get a talent (level 1).
+You can use the points that your dog gains from levelling up to get and upgrade their talents. Each talent has a maximum level of 5. As the default, dogs start off with 15 points (which is enough to level 1 talent all the way to its maximum). As each talent levels up, it takes the number of points as the next level in order to upgrade it, as the following goes:
+* It takes 1 point to get talent (level 1).
 * It takes 2 points to upgrade to level 2.
 * It takes 3 points to upgrade to level 3.
 * It takes 4 points to upgrade to level 4.
@@ -59,11 +59,11 @@ You can use the points that your dog gains from leveling up to get and upgrade t
 Each talent has a special benefit it gives once it is at the maximum level. you can see more information about each individual talent on the [[Talents]] page.
 
 # Owner Interaction
-There are various items that you can use to interact with your dog. The two main ones are with the stick and the [Command Emblem](https://github.com/ProPercivalalb/DoggyTalents/wiki/Items#command-emblem-). The stick allow you to open the dog information menu, which displays all of the information about the dog as well as the talent, texture, and mode selection and other behavioral selections.
+There are various items that you can use to interact with your dog. The two main ones are with the stick and the [Command Emblem](https://github.com/ProPercivalalb/DoggyTalents/wiki/Items#command-emblem-). The stick allows you to open the dog information menu, which displays all of the information about the dog as well as the talent, texture, and mode selection and other behavioural selections.
 
 ## The Dog Menu
 <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/2018-07-01_16.10.10.png" width=700>
-This menu basically shows all of the information of the dog, and includes toggles for different modes/behaviors, and selection for the talents and textures.
+This menu basically shows all of the information of the dog and includes toggles for different modes/behaviours, and selection for the talents and textures.
 
 ### Talents
 This part of the menu allows you to pick/upgrade your dog's talents and spend the current points your dog has left (listed next "Points Left").
@@ -75,10 +75,10 @@ The information in the top right (includes Health, Speed, Owner, Age, and Gender
 This button toggles rather you can hit the dog or not. It is set to false by default, which prevents you from causing damage to your dog accidentally. 
 
 ### Texture Index
-This selection changes the current texture of your dog. It cycles between 13 different textures (including the default vanilla one). There is an intentional bug where if you go pass the default 13 textures, it just displays a missing texture, however this near "infinite" texture selection allows for others to add custom textures to dogs via texturepacks/resourcepacks.
+This selection changes the current texture of your dog. It cycles between 13 different textures (including the default vanilla one). There is an intentional bug where if you go past the default 13 textures, it just displays a missing texture, however, this near "infinite" texture selection allows for others to add custom textures to dogs via texture packs/resource packs.
 
 The following image is all of the current textures a dog can have.
 <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/2018-07-01_16.45.32.png" width=700>
 
 ### Obey Others
-This button toggles rather other players (whom do not own the dog) can interact with the dog. This is set to false by default. Once it is enabled, other players can interact and give orders to the dog.
+This button toggles rather other players (who do not own the dog) can interact with the dog. This is set to false by default. Once it is enabled, other players can interact and give orders to the dog.
