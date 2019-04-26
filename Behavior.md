@@ -45,12 +45,15 @@ The normal levelling system is the default levelling path, in which the dog just
 * [Master treats](https://github.com/ProPercivalalb/DoggyTalents/wiki/Items#master-treat-) can level the dog up to level 60, which is the maximum level for the normal levelling system.
 
 ## Dire Leveling
-The dire levelling system goes beyond the normal levelling path, in which the dog just gains more points as well as additional health with each level. Once it reaches the maximum level for this path, it will not only have total health of 30 HP, it will also be immortal and begin to spawn nether portal particles (this can be configured).
+The dire leveling system goes beyond the normal leveling path, in which the dog just gains more points as well as additional health with each level. Once it reaches the maximum level for this path, it will not only have total health of 30 HP, it will also be immortal and begin to spawn nether portal particles (this can be configured).
 
-* [Dire treats](https://github.com/ProPercivalalb/DoggyTalents/wiki/Items#dire-treat-) can level the dog up to level 30, which is the maximum level for the dire levelling system.
+* [Dire treats](https://github.com/ProPercivalalb/DoggyTalents/wiki/Items#dire-treat-) can level the dog up to level 30, which is the maximum level for the dire leveling system.
+
+### Immortality
+Once the dog hits the maximum level of 30 in the dire leveling path, the dog cannot die. The incapacitated setting does not affect this at all.
 
 ## Talent Leveling
-You can use the points that your dog gains from levelling up to get and upgrade their talents. Each talent has a maximum level of 5. As the default, dogs start off with 15 points (which is enough to level 1 talent all the way to its maximum). As each talent levels up, it takes the number of points as the next level in order to upgrade it, as the following goes:
+You can use the points that your dog gains from leveling up to get and upgrade their talents. Each talent has a maximum level of 5. As the default, dogs start off with 15 points (which is enough to level 1 talent all the way to its maximum). As each talent levels up, it takes the number of points as the next level in order to upgrade it, as the following goes:
 * It takes 1 point to get talent (level 1).
 * It takes 2 points to upgrade to level 2.
 * It takes 3 points to upgrade to level 3.
@@ -59,7 +62,7 @@ You can use the points that your dog gains from levelling up to get and upgrade 
 Each talent has a special benefit it gives once it is at the maximum level. you can see more information about each individual talent on the [[Talents]] page.
 
 # Owner Interaction
-There are various items that you can use to interact with your dog. The two main ones are with the stick and the [Command Emblem](https://github.com/ProPercivalalb/DoggyTalents/wiki/Items#command-emblem-). The stick allows you to open the dog information menu, which displays all of the information about the dog as well as the talent, texture, and mode selection and other behavioural selections.
+There are various items that you can use to interact with your dog. The two main ones are with the stick and the [Command Emblem](https://github.com/ProPercivalalb/DoggyTalents/wiki/Items#command-emblem-). The stick allows you to open the dog information menu, which displays all of the information about the dog as well as the talent, texture, and mode selection and other behavioral selections.
 
 ## The Dog Menu
 <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/2018-07-01_16.10.10.png" width=700>
