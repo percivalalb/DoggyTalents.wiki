@@ -39,9 +39,6 @@
 ### Wool Collar
 <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/2017-07-24_20.15.03.png" width=245>
 
-### Command Emblem
-![](http://i.imgur.com/XjTBSIe.png)
-
 ### Throw Bone
 ![](http://i.imgur.com/Km6mh1o.png)
 
