@@ -49,8 +49,9 @@ The dire leveling system goes beyond the normal leveling path, in which the dog 
 
 * [Dire treats](https://github.com/ProPercivalalb/DoggyTalents/wiki/Items#dire-treat-) can level the dog up to level 30, which is the maximum level for the dire leveling system.
 
-### Immortality
-Once the dog hits the maximum level of 30 in the dire leveling path, the dog cannot die. The incapacitated setting does not affect this at all.
+### ~~Immortality~~ Only MC 1.12 and older versions for MC 1.15
+~~Once the dog hits the maximum level of 30 in the dire leveling path, the dog cannot die. The incapacitated setting does not affect this at all.~~
+In the most recent versions dogs are no longer immortal and can die. However to avoid losing your beloved dog, you can link them with a dog bed and if they ever die can bring them back by right clicking on the bed. To link a dog make sure the dog is standing and shift click the bed, the dog should then path onto the bed. Only when he sits will he be linked.
 
 ## Talent Leveling
 You can use the points that your dog gains from leveling up to get and upgrade their talents. Each talent has a maximum level of 5. As the default, dogs start off with 15 points (which is enough to level 1 talent all the way to its maximum). As each talent levels up, it takes the number of points as the next level in order to upgrade it, as the following goes:
