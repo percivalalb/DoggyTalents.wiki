@@ -51,7 +51,28 @@ The dire leveling system goes beyond the normal leveling path, in which the dog 
 
 ### ~~Immortality~~ Only MC 1.12 and older versions for MC 1.15
 ~~Once the dog hits the maximum level of 30 in the dire leveling path, the dog cannot die. The incapacitated setting does not affect this at all.~~
-In the most recent versions dogs are no longer immortal and can die. However to avoid losing your beloved dog, you can link them with a dog bed and if they ever die can bring them back by right clicking on the bed. To link a dog make sure the dog is standing and shift click the bed, the dog should then path onto the bed. Only when he sits will he be linked.
+In the most recent versions dogs are no longer immortal and can die. However to avoid losing your beloved dog, you can link them with a dog bed and if they ever die can bring them back by right clicking on the bed. To link a dog make sure the dog is standing and shift click the bed, the dog should then path onto the bed. Only when he sits will he be linked. Or if you have access to cheat, you can use the below command to conveniently respawn your dog without using a bed. Please also note that tab auto-completion is supported.
+
+### Respawn Command(MC 1.16+)
+If you know the dog's name :
+```
+/dog revive byname <your name> <your dog name>
+```
+
+If you know the dog's UUID (retrievable via hovering the dog's name in the death message)
+```
+/dog revive byuuid <your name> <your dog uuid>
+```
+
+**Exceptions**
+
+There will be a few exceptions to be considered about
+
+1. **Your dog's name has conflicting characters**
+Your dog's name is containing characters(including spaces) that may not be correctly interpreted by the command line which make it not accepting the name. For example, `BêTô` `Doggo#001-Dog` `Allegro Ma Non Troppo` `#%$@^` etc.In this case, surrounding the name in quotes ("") will work
+```
+/dog revive byname <your name> "<your dog name>"
+```
 
 ## Talent Leveling
 You can use the points that your dog gains from leveling up to get and upgrade their talents. Each talent has a maximum level of 5. As the default, dogs start off with 15 points (which is enough to level 1 talent all the way to its maximum). As each talent levels up, it takes the number of points as the next level in order to upgrade it, as the following goes:
