@@ -1,4 +1,4 @@
-All of items currently in Doggy Talents.
+All of the items currently in Doggy Talents.
 For crafting recipes, visit the [[Crafting Recipes]] Page
 
 # Treats
@@ -12,21 +12,41 @@ The second treat you will need to level up your dog. It can only level the dog t
 The third treat you will need to level up your dog. It can only level the dog to 60. After that, you will require the final tier treat, the Dire Treat.
 
 ### Dire Treat <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/dire_treat.PNG" width=32>
-The forth and final treat you will need to level up your dog. It adds dire levels, which is maxed at 30. After that, you will no longer have the ability to level up the dog, hence the dog has reached the ultimate level. Also, at the maximum dire level, end-like particles will begin to emit from your dog.
+The fourth and final treat you will need to level up your dog. It adds dire levels, which is maxed at 30. After that, you will no longer have the ability to level up the dog, hence the dog has reached the ultimate level. Also, at the maximum dire level, end-like particles will begin to emit from your dog.
 
 
 # Interactive Items
-### Command Emblem <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/command_emblem.png" width=32>
+### ~~Command Emblem~~ (below MC 1.16, have now been replaced by the Whistler) <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/command_emblem.png" width=32>
 This item allows you give orders to your dog through keybinds (The direction arrow keys by default). The up arrow makes your dog stand up, the down arrow makes it sit down, the left arrow makes the dog stop what it's doing, and the right arrow makes the dog come to you. These commands only activate if you have the item in your hands. This item can be obtained with the Starting Items configuration set to true or if you [[craft|Crafting Recipes]] the item.
 
+### Whistler (Note to owner: Image needs to be provided for this section)
+This item allows you to give orders to your dog through commands. It includes several modes which can be set via repeatedly `Shift + Right Click` until the targeted mode's name appeared. Usually `Right click` activate the usage. For now, there are several modes
+
+*  **Stand** : Make all dogs owned in rendered chunks stand up, they may teleport to you if the distance they sit crossed the teleportation threshold. 
+
+*  **Heel** : Makes all _standing_ dogs owned in rendered chunks teleport near to you without regard to the distance from them to you.
+
+*  **Stay** : Makes all dogs owned sit.
+
+*  ***Ok?** : Same as **Stand**
+
+*  **Tactical** : Makes all dogs owned who are in Tactical mode (See [Tactical Mode](https://github.com/percivalalb/DoggyTalents/wiki/Behavior#tactical-t)) to attack a specific entity. To use the mode, point the item into the target entity and `Right Click` to shoot a White object to it, the tatical dog will now set it as their target and will begin to attack.
+
+Talents Specific Mode includes 
+
+*  **Sheperd Whistle** : Instruct Sheperd Dogs to lure livestock. See [Sheperd Dog Talent](https://github.com/percivalalb/DoggyTalents/wiki/Talents)
+
+*  **Roaring Whistle** : Instruct Roaring Gale Dogs to begin Roaring. See [Roaring Gale Talent](https://github.com/percivalalb/DoggyTalents/wiki/Talents)
+
+
 ### Doggy Charm <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/doggy_charm.png" width=32>
-This special item allows you to call up a already tamed and 'converted' (wolf  that has been domesticated into a dog using a Training Treat) dog. This item can only be obtained with the Starting Items configuration set to true.
+This special item allows you to call up an already tamed and 'converted' (wolf  that has been domesticated into a dog using a Training Treat) dog. This item can only be obtained with the Starting Items configuration set to true.
 
 ### Breeding Bone <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/breeding_bone.png" width=32>
 This special bone is required to breed your dogs.
 
 ### Collar Sheers <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/collar_shears.png" width=32>
-These special sheers can cut off the wool collars off your dog. Also, the sheers can untame your dog.
+These special sheers can cut the wool collars off your dog. Also, the sheers can untame your dog.
 
 ### Radar <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/radar.png" width=32>
 This item is like a map, but for locating your dog when it has the Radio Collar equipped. To locate your dog, right click with the item in your main hand and it will give your dog's distance away from you and in which direction it is in. However, this item only works if the dog is in the same dimension.
