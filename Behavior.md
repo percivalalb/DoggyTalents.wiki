@@ -53,7 +53,7 @@ The dire leveling system goes beyond the normal leveling path, in which the dog 
 ~~Once the dog hits the maximum level of 30 in the dire leveling path, the dog cannot die. The incapacitated setting does not affect this at all.~~
 In the most recent versions dogs are no longer immortal and can die. However to avoid losing your beloved dog, you can link them with a dog bed and if they ever die can bring them back by right clicking on the bed. To link a dog make sure the dog is standing and shift click the bed, the dog should then path onto the bed. Only when he sits will he be linked. Or if you have access to cheat, you can use the below command to conveniently respawn your dog without using a bed. Please also note that tab auto-completion is supported.
 
-### Respawn Command(MC 1.16+)
+### Respawn Command (MC 1.16+)
 If you know the dog's name :
 ```
 /dog revive byname <your name> <your dog name>
@@ -75,16 +75,16 @@ Your dog's name is containing characters(including spaces) that may not be corre
 ```
 
 ## Talent Leveling
-You can use the points that your dog gains from leveling up to get and upgrade their talents. Each talent has a maximum level of 5. As the default, dogs start off with 15 points (which is enough to level 1 talent all the way to its maximum). As each talent levels up, it takes the number of points as the next level in order to upgrade it, as the following goes:
-* It takes 1 point to get talent (level 1).
+You can use the points that your dog gained from leveling up to get and upgrade their talents. Each talent has a maximum level of 5. As the default, dogs start off with 15 points (which is enough to maximize one talent). As each talent levels up, it takes the number of points as the next level in order to upgrade it, as the following goes:
+* It takes 1 point to get the talent (level 1).
 * It takes 2 points to upgrade to level 2.
 * It takes 3 points to upgrade to level 3.
 * It takes 4 points to upgrade to level 4.
 * It takes 5 points to upgrade to level 5, the talent's maximum level.
-Each talent has a special benefit it gives once it is at the maximum level. you can see more information about each individual talent on the [[Talents]] page.
+Each talent provides the dog a special benefit once it is at the maximum level. More information can be obtained about each individual talent on the [[Talents]] page.
 
 # Owner Interaction
-There are various items that you can use to interact with your dog. The two main ones are with the stick and the [Command Emblem](https://github.com/ProPercivalalb/DoggyTalents/wiki/Items#command-emblem-). The stick allows you to open the dog information menu, which displays all of the information about the dog as well as the talent, texture, and mode selection and other behavioral selections.
+There are various items that you can use to interact with your dog. The two main ones are the stick and the ~~[Command Emblem](https://github.com/ProPercivalalb/DoggyTalents/wiki/Items#command-emblem-)~~ (replaced with the Whistler in MC 1.16, see [Whistler](https://github.com/percivalalb/DoggyTalents/wiki/Items#whistler-note-to-owner-image-needs-to-be-provided-for-this-section)). The stick allows you to open the dog information menu, which displays all of the information about the dog as well as the talent, texture, and mode selection and other behavioral selections.
 
 ## The Dog Menu
 <img src="https://github.com/ProPercivalalb/DoggyTalents/blob/master/images/2018-07-01_16.10.10.png" width=700>
